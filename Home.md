@@ -75,7 +75,7 @@ retebuonvivere.org features
 ### Linked Open Data
 * section *SPARQL endpoint* **[____]** - Allow open access of our data in the spirit of linked-open-data.
 
-#### Gamification
+### Gamification
 * Congratulatory message after creating an *event* **[____]** - 'Congratulations! Editing your events in the shared caledar permit cooperative/collective planning. If all organizations do as you did, we'll have more coordination in the events porfolio of the civil society. This equals more audience, more collaborators, more results!'.
 * Congratulatory message after creating a *relation* **[____]** - 'Congratulations! The relation you created is visible in the network graph [link to]. If all organizations do as you did, we can be visible as a connected and organized civil society and we can boost our capacity of changing the world better!".
 * Congratulatory message after editing *Organization profile* **[____]** - ' '.
