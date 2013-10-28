@@ -23,6 +23,9 @@ retebuonvivere.org features
   * search funcionality **[____]**.
 * section *map* **[____]** - All the organizations and projects located on a map.
 
+### Media management
+* Media functions  **[____]** - Manage pictures, videos and files for Organizations, projects, and all content types.
+
 ### Relations
 * content type *relation* **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations and other projects;
   * RDF-mapped **[____]**;
