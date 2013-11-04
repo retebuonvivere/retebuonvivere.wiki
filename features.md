@@ -72,6 +72,7 @@
   * paneel *upcoming events* - next 5 events from all organizations.
 
 ### Linked Open Data
+Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of [rbv_org wiki][15]. 
 * section *SPARQL endpoint* **[____]** - Allow open access of our data in the spirit of linked-open-data.
 
 ### Gamification
@@ -95,3 +96,5 @@
 [12]: https://github.com/miromarchi/rbv_rel
 [13]: https://github.com/miromarchi/rbv_com_fields
 [14]: https://github.com/fonzy85vr/retebuonvivere#developing
+[15]: https://github.com/miromarchi/rbv_org/wiki
+[16]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
