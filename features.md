@@ -42,6 +42,7 @@ If you find something you can and want to contribute to, great! Let us know and 
 
 ### Relations
 * content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations and other projects;
+  * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
 * taxonomy vocabulary *relation types* **high** **[done]** - Edit by administrators only;
@@ -116,3 +117,4 @@ Specific documentation for this topic and feature at [Semantic Web Structured da
 [14]: https://github.com/fonzy85vr/retebuonvivere#developing
 [15]: https://github.com/miromarchi/rbv_org/wiki
 [16]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
+[17]: https://github.com/fonzy85vr/retebuonvivere/issues/4
