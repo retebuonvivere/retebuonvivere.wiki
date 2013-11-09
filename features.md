@@ -41,10 +41,14 @@ If you find something you can and want to contribute to, great! Let us know and 
 * Media functions **normal**  **[____]** - Manage pictures, videos and files for Organizations, projects, and all content types.
 
 ### Relations
-* content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations and other projects;
+* content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
   * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
+* content type *collaboration* **high** **[done]** → [go to the repository][19] - Group content. Organizations can describe their collaborations on projects of other organizations;
+  * as shared content between two groups **high** **[done]**;
+  * RDF-mapped **low** **[____]**;
+    * Schema.org mapping **high** **[____]**.
 * taxonomy vocabulary *relation types* **high** **[done]** - Edit by administrators only;
   * RDF-mapped **low** **[____]**;
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
@@ -92,7 +96,8 @@ If you find something you can and want to contribute to, great! Let us know and 
 
 ### Linked Open Data
 Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of [rbv_org wiki][15]. 
-* section *SPARQL endpoint* **normal** **[____]** - Allow open access of our data in the spirit of linked-open-data.
+* section *SPARQL endpoint* **normal** **[done]** → [go to the repository][18] - Allow open access of our data in the spirit of linked-open-data.
+* section *linked open data* **normal** **[____]** - Primary link menu and static page to explain what's all this about.
 
 ### Gamification
 * Congratulatory message after creating an *event* **normal** **[____]** - 'Congratulations! Editing your events in the shared caledar permit cooperative/collective planning. If all organizations do as you did, we'll have more coordination in the events porfolio of the civil society. This equals more audience, more collaborators, more results!'.
@@ -118,3 +123,5 @@ Specific documentation for this topic and feature at [Semantic Web Structured da
 [15]: https://github.com/miromarchi/rbv_org/wiki
 [16]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
 [17]: https://github.com/fonzy85vr/retebuonvivere/issues/4
+[18]: https://github.com/miromarchi/rbv_sparql
+[19]: https://github.com/miromarchi/rbv_relpro
