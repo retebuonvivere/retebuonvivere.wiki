@@ -17,6 +17,8 @@ Priority is stated after feature title in relative terms: **high**, **normal**, 
 If you find something you can and want to contribute to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
 
 ### Organizations
+→ Specific documentation for this topic and feature in rbv_org submodule [wiki][15].
+
 * content type *organization* **high** **[done]** → [go to the repository][9];
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
   * RDF-mapped for the semantic web **low** **[____]**;
@@ -95,7 +97,7 @@ If you find something you can and want to contribute to, great! Let us know and 
   * paneel *upcoming events* **normal** - next 5 events from all organizations.
 
 ### Linked Open Data
-Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of [rbv_org wiki][15]. 
+→ Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of rbv_org submodule [wiki][15]. 
 * section *SPARQL endpoint* **normal** **[done]** → [go to the repository][18] - Allow open access of our data in the spirit of linked-open-data.
 * section *linked open data* **normal** **[____]** - Primary link menu and static page to explain what's all this about.
 
