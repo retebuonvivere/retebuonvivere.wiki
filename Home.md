@@ -1,7 +1,7 @@
 Welcome to the retebuonvivere wiki Documentation!
 
 1. Start from [README.md][1] for main information on [retebuonvivere][2] project.
-  README table of contents
+  README table of contents:
   * [what is retebuonvivere.org](https://github.com/fonzy85vr/retebuonvivere#what-is-retebuonvivereorg)
   * [structure of the project](https://github.com/fonzy85vr/retebuonvivere#structure-of-the-project)
   * [developing](https://github.com/fonzy85vr/retebuonvivere#developing)
@@ -11,7 +11,7 @@ Welcome to the retebuonvivere wiki Documentation!
   * [technical staff](https://github.com/fonzy85vr/retebuonvivere#technical-staff)
 
 2. [Features][3]. Here you can find documentations for all retebuonvivere features.
-  Features table of contents
+  Features table of contents:
   * [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#organizations)
   * [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
   * [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#relations)
