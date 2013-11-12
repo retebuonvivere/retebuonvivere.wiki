@@ -1,7 +1,7 @@
-Welcome to the retebuonvivere wiki Documentation!
+Welcome to the wiki Documentation home of [retebuonvivere][2] project.
 
 ### main README
-Start from [README.md][1] for main information on [retebuonvivere][2] project.
+Start from main [README.md][1] for main information on retebuonvivere project.
 
 README's table of contents:
 * [what is retebuonvivere.org](https://github.com/fonzy85vr/retebuonvivere#what-is-retebuonvivereorg)
