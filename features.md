@@ -12,9 +12,15 @@
 * [Gamification](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#gamification)
 * [Development](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#development)
 
-Priority is stated after feature title in relative terms: **high**, **normal**, **low**.
+***
 
-If you find something you can and want to contribute to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
+**Priority** is stated after feature title in relative terms: **high**, **normal**, **low**.
+
+**Scope** of contents is of two types: **network**, **group** (network contents refer to all organizations and members while group contents refer only tho the organization group).
+
+If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
+
+***
 
 ### Organizations
 → Specific documentation for this topic and feature in rbv_org submodule's [wiki][15].
@@ -24,6 +30,9 @@ If you find something you can and want to contribute to, great! Let us know and 
   * RDF-mapped for the semantic web **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
   * drupal_roles: site administrator, anonimous, authenticated, organization member **high** **[done]**;
+  * drupal_roles: network administrator **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, ...;
+  * drupal_roles: organization administrator **normal** **[____]** - only one administrator per Organization;
+  * rule "create organization on assigning role org_admin" **normal** **[____]** - so to automate the process of adding an organization to the network for site administrators.
   * og_roles: group administrator, group editor (both are organization members) **high** **[done]**.
 * content type *proejct* **high** **[done]** → [go to the repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
