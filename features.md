@@ -1,16 +1,16 @@
 ### table of contents
-* [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#organizations)
-* [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#media-management)
-* [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#relations)
-* [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#posts)
-* [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#shared-calendar)
-* [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#interacting-commenting)
-* [Tools](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#tools)
-* [?Books](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#books)
-* [Home Page](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#home-page)
-* [Linked Open Data](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#linked-open-data)
-* [Gamification](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#gamification)
-* [Development](https://github.com/fonzy85vr/retebuonvivere/wiki/_preview#development)
+* [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#organizations)
+* [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
+* [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#relations)
+* [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/features#posts)
+* [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/features#shared-calendar)
+* [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/features#interacting-commenting)
+* [Tools](https://github.com/fonzy85vr/retebuonvivere/wiki/features#tools)
+* [?Books](https://github.com/fonzy85vr/retebuonvivere/wiki/features#books)
+* [Home Page](https://github.com/fonzy85vr/retebuonvivere/wiki/features#home-page)
+* [Linked Open Data](https://github.com/fonzy85vr/retebuonvivere/wiki/features#linked-open-data)
+* [Gamification](https://github.com/fonzy85vr/retebuonvivere/wiki/features#gamification)
+* [Development](https://github.com/fonzy85vr/retebuonvivere/wiki/features#development)
 
 ***
 
