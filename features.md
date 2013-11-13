@@ -30,9 +30,9 @@ If you find something you can and want to **contribute** to, great! Let us know 
   * RDF-mapped for the semantic web **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
   * drupal_roles: site administrator, anonimous, authenticated, organization member **high** **[done]**;
-  * drupal_roles: network administrator **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, ...;
-  * drupal_roles: organization administrator **normal** **[____]** - only one administrator per Organization;
-  * rule "create organization on assigning role org_admin" **normal** **[____]** - so to automate the process of adding an organization to the network for site administrators.
+  * drupal_roles: network administrator **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, add a new organization and add people...;
+  * drupal_roles: organization admin **normal** **[____]** - only one administrator per Organization;
+  * rule "create organization on creating new user with role org_admin" **low** **[____]** - so to automate the process of adding an organization to the network for site administrators.
   * og_roles: group administrator, group editor (both are organization members) **high** **[done]**.
 * content type *proejct* **high** **[done]** → [go to the repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
