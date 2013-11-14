@@ -68,8 +68,12 @@ If you find something you can and want to **contribute** to, great! Let us know 
 ### Posts
 * content type *post* **low** **[____]** (Group content. Organizations can post *news*, *posts* and *press review articles*;
   * RDF-mapped **low** **[____]**;
-    * Schema.org **low** mapping **[____]**;
-* ?section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups.
+    * Schema.org mapping **low** **[____]**;
+* RSS feeds importing **normal** **[____]**;
+* RSS feeds taxonomy based filtering **normal** **[____]**.
+* ?section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
+  * RSS feeds importing from organization websites **normal** **[____]**;
+  * social network integration **normal** **[____]** - stream from social networks like wiser.org, zoes.it, facebook;
 * ?section *selected outsource information* **normal** **[____]** - RSS feeds from sources selected by the network organizations;
   * RSS feeds importing **normal** **[____]**;
   * RSS feeds taxonomy based filtering **normal** **[____]**.
@@ -85,9 +89,10 @@ If you find something you can and want to **contribute** to, great! Let us know 
 
 ### Interacting, commenting
 * section *discussion forum* **normal** **[done]** - Network content.
-* content type *poll* **low** **[____]** - Group content.
-* content type *question* **low** **[____]** - Network content. For Q&A functionality.
+* ?content type *poll* **low** **[____]** - Group content.
+* ?content type *question* **low** **[____]** - Network content. For Q&A functionality.
 * section *wiki* **normal** **[____]** - Network content.
+* section *FAQ* **low** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
 
 ### Tools
 * content type *tool* **low** **[____]** - Edit by administrators only. Tools examples: microcredit from local association, fund rising tool from local etical bank, ecc... 
