@@ -8,6 +8,7 @@ README's table of contents:
 * [structure of the project](https://github.com/fonzy85vr/retebuonvivere#structure-of-the-project)
 * [developing](https://github.com/fonzy85vr/retebuonvivere#developing)
 * [start](https://github.com/fonzy85vr/retebuonvivere#start)
+* [demo](https://github.com/fonzy85vr/retebuonvivere#demo)
 * [rationale of this project](https://github.com/fonzy85vr/retebuonvivere#rationale-of-the-project)
 * [promoters](https://github.com/fonzy85vr/retebuonvivere#promoters)
 * [technical staff](https://github.com/fonzy85vr/retebuonvivere#technical-staff)
