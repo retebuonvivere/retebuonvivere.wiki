@@ -47,7 +47,7 @@ Features' table of contents:
       * [retebuonvivere distro diff](https://github.com/miromarchi/rbv_profile/wiki#retebuonvivere-distro-diff)
       * [base distro](https://github.com/miromarchi/rbv_profile/wiki#base-distro)
 
-→ Specific feature documentation (if present) is linked also in each feature section.
+→ Specific feature documentation is linked also in each feature section.
 
 [0]: https://github.com/fonzy85vr/retebuonvivere
 [1]: https://github.com/fonzy85vr/retebuonvivere/blob/master/README.md
