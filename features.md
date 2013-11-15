@@ -29,7 +29,7 @@ If you find something you can and want to **contribute** to, great! Let us know 
 
 * content type *organization* **high** **[done]** → [go to the repository][9];
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
-  * RDF-mapped for the semantic web **low** **[____]**; * 
+  * RDF-mapped for the semantic web **low** **[____]**; 
     → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
     * [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
     * Schema.org mapping **high** **[done]**;
