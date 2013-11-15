@@ -18,6 +18,8 @@
 
 **Scope** of contents is of two types: **network**, **group** (network contents refer to all organizations and members while group contents refer only tho the organization group).
 
+→ Specific feature documentation (if present) is linked in each feature section.
+
 If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
 
 ***
@@ -123,11 +125,14 @@ If you find something you can and want to **contribute** to, great! Let us know 
 * Congratulatory message after editing *Organization profile* **low** **[____]** - ' '.
 
 ### Development
+→ Specific documentation for this topic in rbv_profile submodule's [wiki][3].
+
 * project *makefile* **high** **[done]** → [go to the repository][5] - Build the website from this makefile.
-* project *profile* **high**  **[____]** - Store soft configuration - i.e. taxonomy terms, site title, default theme, ... - in profile (in the spirit of code driven development [see README#Development][14].
+* project *profile* **high**  **[____]** → [go to the repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
 * commons fields **high** **[done]** → [go to the repository][13] - All the commons fields and taxonomy vocabularies (not terms) in one feature.
 
-
+[3]: https://github.com/miromarchi/rbv_profile/wiki
+[4]: https://github.com/miromarchi/rbv_profile
 [5]: https://github.com/miromarchi/rbv_drupal_make
 [6]: https://drupal.org/
 [7]: https://drupal.org/project/panopoly
