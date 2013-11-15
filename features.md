@@ -18,7 +18,7 @@
 
 **Scope** of contents is of two types: **network**, **group** (network contents refer to all organizations and members while group contents refer only tho the organization group).
 
-→ Specific feature documentation (if present) is linked in each feature section.
+→ Specific documentation (if present) is linked in each feature section.
 
 If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
 
