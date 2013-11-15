@@ -52,6 +52,8 @@ If you find something you can and want to **contribute** to, great! Let us know 
 * Media functions **normal**  **[____]** - Manage pictures, videos and files for Organizations, projects, and all content types.
 
 ### Relations
+→ Specific documentation for this topic and feature in rbv_org submodule's [README][20].
+
 * content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
   * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
   * RDF-mapped **low** **[____]**;
@@ -141,3 +143,4 @@ If you find something you can and want to **contribute** to, great! Let us know 
 [17]: https://github.com/fonzy85vr/retebuonvivere/issues/4
 [18]: https://github.com/miromarchi/rbv_sparql
 [19]: https://github.com/miromarchi/rbv_relpro
+[20]: https://github.com/miromarchi/rbv_rel/blob/master/README.md
