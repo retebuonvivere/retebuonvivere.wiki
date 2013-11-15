@@ -52,7 +52,7 @@ If you find something you can and want to **contribute** to, great! Let us know 
 * Media functions **normal**  **[____]** - Manage pictures, videos and files for Organizations, projects, and all content types.
 
 ### Relations
-→ Specific documentation for this topic and feature in rbv_org submodule's [README][20].
+→ Specific documentation for this topic and feature in rbv_rel submodule's [README][20].
 
 * content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
   * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
