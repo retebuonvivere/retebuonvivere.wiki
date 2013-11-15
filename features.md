@@ -29,7 +29,9 @@ If you find something you can and want to **contribute** to, great! Let us know 
 
 * content type *organization* **high** **[done]** → [go to the repository][9];
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
-  * RDF-mapped for the semantic web **low** **[____]**;
+  * RDF-mapped for the semantic web **low** **[____]**; * 
+    → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
+    * [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
     * Schema.org mapping **high** **[done]**;
   * drupal_roles: *site administrator*, *anonimous*, *authenticated*, *organization member* **high** **[done]**;
   * drupal_roles: *network admin* **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, add a new organization and add people...;
@@ -131,6 +133,7 @@ If you find something you can and want to **contribute** to, great! Let us know 
 * project *profile* **high**  **[____]** → [go to the repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
 * commons fields **high** **[done]** → [go to the repository][13] - All the commons fields and taxonomy vocabularies (not terms) in one feature.
 
+[2]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
 [3]: https://github.com/miromarchi/rbv_profile/wiki
 [4]: https://github.com/miromarchi/rbv_profile
 [5]: https://github.com/miromarchi/rbv_drupal_make
