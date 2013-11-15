@@ -5,7 +5,7 @@ Welcome to the wiki Documentation home of [retebuonvivere][0] project.
 ## main README
 Start from main [README.md][1] for main information on retebuonvivere project.
 
-README's table of contents:
+README's table of contents:
 * [what is retebuonvivere.org](https://github.com/fonzy85vr/retebuonvivere#what-is-retebuonvivereorg)
 * [structure of the project](https://github.com/fonzy85vr/retebuonvivere#structure-of-the-project)
 * [developing](https://github.com/fonzy85vr/retebuonvivere#developing)
@@ -20,8 +20,14 @@ In [features][2] section you'll find documentation for all retebuonvivere featur
 
 Features' table of contents:
 * [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#organizations)
+  * rbv_org submodule's [README](https://github.com/miromarchi/rbv_org/blob/master/README.md)
+  * rbv_org submodule's [wiki](https://github.com/miromarchi/rbv_org/wiki)
+    * [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)](https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF) wiki page
+    * [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
+  * rbv_project submodule's [README](https://github.com/miromarchi/rbv_project/blob/master/README.md)
 * [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
 * [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#relations)
+  * rbv_rel submodule's [README](https://github.com/miromarchi/rbv_rel/blob/master/README.md)
 * [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/features#posts)
 * [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/features#shared-calendar)
 * [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/features#interacting-commenting)
@@ -31,23 +37,18 @@ Features' table of contents:
 * [Linked Open Data](https://github.com/fonzy85vr/retebuonvivere/wiki/features#linked-open-data)
 * [Gamification](https://github.com/fonzy85vr/retebuonvivere/wiki/features#gamification)
 * [Development](https://github.com/fonzy85vr/retebuonvivere/wiki/features#development)
+  * rbv_profile submodule's [wiki](https://github.com/miromarchi/rbv_profile/wiki) which is the main developing wiki.
+    * [developing workflow](https://github.com/miromarchi/rbv_profile/wiki#developing-workflow)
+    * [documentation](https://github.com/miromarchi/rbv_profile/wiki#documentation)
+      * [profiles](https://github.com/miromarchi/rbv_profile/wiki#profiles)
+      * [code driven development](https://github.com/miromarchi/rbv_profile/wiki#code-driven-development)
+    * [distribution](https://github.com/miromarchi/rbv_profile/wiki#distribution)
+      * [social distros](https://github.com/miromarchi/rbv_profile/wiki#social-distros)
+      * [retebuonvivere distro diff](https://github.com/miromarchi/rbv_profile/wiki#retebuonvivere-distro-diff)
+      * [base distro](https://github.com/miromarchi/rbv_profile/wiki#base-distro)
 
-→ Specific feature documentation (if present) is linked in each feature section.
-
-## developing
-In [developing][3] wiki section we gather all documentation about make file, profile, code-driven development (based on features), distributions...
-
-developing's table of contents:
-* [developing workflow](https://github.com/miromarchi/rbv_profile/wiki#developing-workflow)
-* [documentation](https://github.com/miromarchi/rbv_profile/wiki#documentation)
-  * [profiles](https://github.com/miromarchi/rbv_profile/wiki#profiles)
-  * [code driven development](https://github.com/miromarchi/rbv_profile/wiki#code-driven-development)
-* [distribution](https://github.com/miromarchi/rbv_profile/wiki#distribution)
-  * [social distros](https://github.com/miromarchi/rbv_profile/wiki#social-distros)
-  * [retebuonvivere distro diff](https://github.com/miromarchi/rbv_profile/wiki#retebuonvivere-distro-diff)
-  * [base distro](https://github.com/miromarchi/rbv_profile/wiki#base-distro)
+→ Specific feature documentation (if present) is linked also in each feature section.
 
 [0]: https://github.com/fonzy85vr/retebuonvivere
 [1]: https://github.com/fonzy85vr/retebuonvivere/blob/master/README.md
 [2]: https://github.com/fonzy85vr/retebuonvivere/wiki/features
-[3]: https://github.com/miromarchi/rbv_profile/wiki
