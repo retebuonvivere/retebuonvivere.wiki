@@ -1,5 +1,7 @@
 Welcome to the wiki Documentation home of [retebuonvivere][0] project.
 
+This is the main wiki *tree*. All documentation pages, including those scattered in submodules' wikis, are linked here for navigation sake!
+
 ***
 
 ## main README
