@@ -46,6 +46,7 @@ Features' table of contents:
       * [social distros](https://github.com/miromarchi/rbv_profile/wiki#social-distros)
       * [retebuonvivere distro diff](https://github.com/miromarchi/rbv_profile/wiki#retebuonvivere-distro-diff)
       * [base distro](https://github.com/miromarchi/rbv_profile/wiki#base-distro)
+      * [what's next](https://github.com/miromarchi/rbv_profile/wiki#whats-next)
 
 → Specific feature documentation is linked also in each feature section.
 
