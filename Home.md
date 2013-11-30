@@ -30,7 +30,7 @@ Features' table of contents:
 * [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
 * [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#relations)
   * rbv_rel submodule's [README](https://github.com/miromarchi/rbv_rel/blob/master/README.md)
-  * [relations system wiki][8](https://github.com/miromarchi/rbv_relations/wiki)
+  * [relations system wiki](https://github.com/miromarchi/rbv_relations/wiki)
 * [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/features#posts)
 * [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/features#shared-calendar)
 * [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/features#interacting-commenting)
