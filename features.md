@@ -22,6 +22,7 @@
 
 If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
 
+There a special issue [next steps][22] where the conversation on what we are doing right now takes place. Check it out.
 ***
 
 ### Organizations
@@ -38,6 +39,7 @@ If you find something you can and want to **contribute** to, great! Let us know 
   * drupal_roles: *organization admin* **normal** **[____]** - only one administrator per Organization;
   * rule *create organization on creating new user with role organization admin* **low** **[____]** - so to automate the process of adding an organization to the network for organization admins.
   * og_roles: *group administrator*, *group editor* (both are organization members, the group administrator is an organization admin) **high** **[done]**.
+
 * content type *proejct* **high** **[done]** → [go to the repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
     * Schema.org mapping **high** **[done]**.
@@ -53,7 +55,7 @@ If you find something you can and want to **contribute** to, great! Let us know 
 * section *map* **normal** **[____]** - All the organizations and projects located on a map.
 
 ### Media management
-* Media functions **normal**  **[____]** - Manage pictures, videos and files for Organizations, projects, and all content types.
+* Media functions **normal**  **[done]** - Manage pictures, videos and files for Organizations, projects, and all content types.
 
 ### Relations
 → Specific documentation for this topic and feature in rbv_rel submodule's [README][20]
@@ -155,3 +157,4 @@ If you find something you can and want to **contribute** to, great! Let us know 
 [19]: https://github.com/miromarchi/rbv_relpro
 [20]: https://github.com/miromarchi/rbv_rel/blob/master/README.md
 [21]: https://github.com/miromarchi/rbv_relations/wiki
+[22]: https://github.com/fonzy85vr/retebuonvivere/issues/11
