@@ -134,7 +134,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
 → Specific documentation for this topic in rbv_profile submodule's [wiki][3].
 
 * project *makefile* **high** **[done]** → [go to the repository][5] - Build the website from this makefile.
-* project *profile* **high**  **[____]** → [go to the repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
+* project *profile* **high**  **[done]** → [go to the repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
 * commons fields **high** **[done]** → [go to the repository][13] - All the commons fields and taxonomy vocabularies (not terms) in one feature.
 
 [2]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
