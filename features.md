@@ -28,7 +28,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
 ### Organizations
 → Specific documentation for this topic and feature in rbv_org submodule's [wiki][15].
 
-* content type *organization* **high** **[done]** → [go to the repository][9];
+* content type *organization* **high** **[done]** → [go to repository][9];
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
   * RDF-mapped for the semantic web **low** **[____]**; 
     → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
@@ -40,7 +40,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
   * rule *create organization on creating new user with role organization admin* **low** **[____]** - so to automate the process of adding an organization to the network for organization admins.
   * og_roles: *group administrator*, *group editor* (both are organization members, the group administrator is an organization admin) **high** **[done]**.
 
-* content type *proejct* **high** **[done]** → [go to the repository][10] - Group content. Every organization can create projects pages for describing their projects;
+* content type *proejct* **high** **[done]** → [go to repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
     * Schema.org mapping **high** **[done]**.
 * taxonomy vocabulary *organization types* **high** **[done]** - Edit by administrators only;
@@ -49,7 +49,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
 * taxonomy vocabulary *categories* **high** **[done]** - Edit by administrators only;
   * RDF-mapped **low** **[____]**;
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
-* section *explore the network* **high** **[done]** → [go to the repository][11] - list of all organizations and projects;
+* section *explore the network* **high** **[done]** → [go to repository][11] - list of all organizations and projects;
   * taxonomy based filters **high** **[done]**;
   * search funcionality **normal** **[____]**.
 * section *map* **normal** **[____]** - All the organizations and projects located on a map.
@@ -62,11 +62,11 @@ There a special issue [next steps][22] where the conversation on what we are doi
 
 → and mostly in the [relations system wiki][21].
 
-* content type *relation* **high** **[done]** → [go to the repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
+* content type *relation* **high** **[done]** → [go to repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
   * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
-* content type *collaboration* **high** **[done]** → [go to the repository][19] - Group content. Organizations can describe their collaborations on projects of other organizations;
+* content type *collaboration* **high** **[done]** → [go to repository][19] - Group content. Organizations can describe their collaborations on projects of other organizations;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[____]**.
 * taxonomy vocabulary *relation types* **high** **[done]** - Edit by administrators only;
@@ -121,7 +121,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
 
 ### Linked Open Data
 → Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of rbv_org submodule's [wiki][15]. 
-* section *SPARQL endpoint* **normal** **[done]** → [go to the repository][18] - Allow open access of our data in the spirit of linked-open-data.
+* section *SPARQL endpoint* **normal** **[done]** → [go to repository][18] - Allow open access of our data in the spirit of linked-open-data.
 * section *linked open data* **normal** **[____]** - Primary link menu and static page to explain what's all this about.
 
 ### Gamification
@@ -132,9 +132,9 @@ There a special issue [next steps][22] where the conversation on what we are doi
 ### Development
 → Specific documentation for this topic in rbv_profile submodule's [wiki][3].
 
-* project *makefile* **high** **[done]** → [go to the repository][5] - Build the website from this makefile.
-* project *profile* **high**  **[done]** → [go to the repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
-* commons fields **high** **[done]** → [go to the repository][13] - All the commons fields and taxonomy vocabularies (not terms) in one feature.
+* project *makefile* **high** **[done]** → [go to repository][5] - Build the website from this makefile.
+* project *profile* **high**  **[done]** → [go to repository][4] - Store soft configuration (i.e. taxonomy terms, site title, default theme, ...) in profile (in the spirit of code driven development [see README#developing][14].
+* commons fields **high** **[done]** → [go to repository][13] - All the commons fields and taxonomy vocabularies (not terms) in one feature.
 
 [2]: https://github.com/miromarchi/rbv_org/wiki/Semantic-Web-Structured-data-RDF
 [3]: https://github.com/miromarchi/rbv_profile/wiki
