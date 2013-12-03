@@ -67,7 +67,6 @@ There a special issue [next steps][22] where the conversation on what we are doi
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[done]**;
 * content type *collaboration* **high** **[done]** → [go to the repository][19] - Group content. Organizations can describe their collaborations on projects of other organizations;
-  * as shared content between two groups **high** **[done]**;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[____]**.
 * taxonomy vocabulary *relation types* **high** **[done]** - Edit by administrators only;
