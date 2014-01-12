@@ -18,7 +18,7 @@
 
 **Scope** of contents is of two types: **network**, **group** (network contents refer to all organizations and members while group contents refer only tho the organization group).
 
-→ Specific documentation (if present) is linked in each feature section.
+→ Specific documentation (if present) is linked at each feature section.
 
 If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
 
@@ -32,13 +32,14 @@ There a special issue [next steps][22] where the conversation on what we are doi
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
   * RDF-mapped for the semantic web **low** **[____]**; 
     → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
-    * [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
     * Schema.org mapping **high** **[done]**;
   * drupal_roles: *site administrator*, *anonimous*, *authenticated*, *organization member* **high** **[done]**;
   * drupal_roles: *network admin* **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, add a new organization and add people...;
   * drupal_roles: *organization admin* **normal** **[____]** - only one administrator per Organization;
   * rule *create organization on creating new user with role organization admin* **low** **[____]** - so to automate the process of adding an organization to the network for organization admins.
   * og_roles: *group administrator*, *group editor* (both are organization members, the group administrator is an organization admin) **high** **[done]**.
+
+→ [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
 
 * content type *proejct* **high** **[done]** → [go to repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
@@ -55,12 +56,12 @@ There a special issue [next steps][22] where the conversation on what we are doi
 * section *map* **normal** **[____]** - All the organizations and projects located on a map.
 
 ### Media management
-* Media functions **normal**  **[done]** - Manage pictures, videos and files for Organizations, projects, and all content types.
+* Media functions **normal**  **[done]** - Manage pictures, videos and files for Organizations, projects, and all content types (Panopoly features).
 
 ### Relations
 → Specific documentation for this topic and feature in rbv_rel submodule's [README][20]
 
-→ and mostly in the [relations system wiki][21].
+→ and mostly in the [relation wiki][21].
 
 * content type *relation* **high** **[done]** → [go to repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
   * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
@@ -155,5 +156,5 @@ There a special issue [next steps][22] where the conversation on what we are doi
 [18]: https://github.com/miromarchi/rbv_sparql
 [19]: https://github.com/miromarchi/rbv_relpro
 [20]: https://github.com/miromarchi/rbv_rel/blob/master/README.md
-[21]: https://github.com/miromarchi/rbv_relations/wiki
+[21]: https://github.com/miromarchi/rbv_relation/wiki
 [22]: https://github.com/fonzy85vr/retebuonvivere/issues/11
