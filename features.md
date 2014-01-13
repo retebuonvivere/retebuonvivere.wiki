@@ -30,18 +30,18 @@ There a special issue [next steps][22] where the conversation on what we are doi
 
 * content type *organization* **high** **[done]** → [go to repository][9];
   * as an [organic group][8] **high** **[done]** - each organization of the civil society has one group account;
-  * RDF-mapped for the semantic web **low** **[____]**; 
-    → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
+  * RDF-mapped for the semantic web **low** **[____]**;
+     → see [Semantic web - structured data (RDF, RDFa, SPARQL endpoint...)][2] rbv_org wiki page.
     * Schema.org mapping **high** **[done]**;
   * drupal_roles: *site administrator*, *anonimous*, *authenticated*, *organization member* **high** **[done]**;
-  * drupal_roles: *network admin* **normal** **[____]** - someone who can resolve conflicts for shared contents, add content with scope = network, add a new organization and add people...;
-  * drupal_roles: *organization admin* **normal** **[____]** - only one administrator per Organization;
+  * drupal_roles: *network admin* **normal** **[done]** - someone who can resolve conflicts for shared contents, add content with scope = network, add a new organization and add people...;
+  * drupal_roles: *organization admin* **normal** **[done]** - only one administrator per Organization;
   * rule *create organization on creating new user with role organization admin* **low** **[____]** - so to automate the process of adding an organization to the network for organization admins.
   * og_roles: *group administrator*, *group editor* (both are organization members, the group administrator is an organization admin) **high** **[done]**.
 
 → [Display related (panels, view modes...)](https://github.com/miromarchi/rbv_org/wiki/display-related) wiki page
 
-* content type *proejct* **high** **[done]** → [go to repository][10] - Group content. Every organization can create projects pages for describing their projects;
+* content type *proejct/activity* **high** **[done]** → [go to repository][10] - Group content. Every organization can create projects pages for describing their projects;
   * RDF-mapped for the semantic web **low** **[____]**;
     * Schema.org mapping **high** **[done]**.
 * taxonomy vocabulary *organization types* **high** **[done]** - Edit by administrators only;
@@ -61,19 +61,20 @@ There a special issue [next steps][22] where the conversation on what we are doi
 ### Relations
 → Specific documentation for this topic and feature in rbv_rel submodule's [README][20]
 
-→ and mostly in the [relation wiki][21].
+→ and mostly in the **[relation wiki][21]**.
 
-* content type *relation* **high** **[done]** → [go to repository][12] - Group content. Organizations can describe their cooperative relations with other organizations;
-  * as shared content between two groups **high** **[done]** - [see issue #4][17] for details.
-  * RDF-mapped **low** **[____]**;
-    * Schema.org mapping **high** **[done]**;
 * content type *collaboration* **high** **[done]** → [go to repository][19] - Group content. Organizations can describe their collaborations on projects of other organizations;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[____]**.
+* relation type *cooperates with* **high** **[done]** → [go to repository][12] - Relations (built with relation module) are automatically generated from user defined collaborations;
+  * rule *auto relation* **high** **[done]** - automatically generate relations from user defined collaborations;
+  * RDF-mapped **low** **[____]**;
+    * Schema.org mapping **high** **[____]**;
 * taxonomy vocabulary *relation types* **high** **[done]** - Edit by administrators only;
   * RDF-mapped **low** **[____]**;
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
-* section *see the network* (or *the graph*) **high** **[____]** - Displaying organizations and projects as *nodes* and relations as *ties*, following the graph visualization theory.
+* section *see the network* (or *the graph*) **high** **[done]** → [go to repository][23] - Displaying organizations and projects as *nodes* and relations as *ties*, following the graph visualization theory.
+  * make this viz a beautiful visualization **high** **[____]**.
 
 ### Posts
 * content type *post* **low** **[____]** (Group content. Organizations can post *news*, *posts* and *press review articles*;
@@ -90,16 +91,16 @@ There a special issue [next steps][22] where the conversation on what we are doi
 * ?an alternative to the previous section is a *content follow* functionality coupled with *user dashboard*, in order to allow users to have their personalized "follow the network" section.
 
 ### Shared calendar
-* content type *event* **high** **[____]** - Group and network content. Organizations can have their own calendar of events and can see the network calendar in order to allow cooperative/collective planning;
+* content type *event* **high** **[done]** → [go to repository][24] - Group and network content. Organizations can have their own calendar of events and can see the network calendar in order to allow cooperative/collective planning;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[____]**;
-  * Organization calendar and events **high** **[____]**;
-  * Network calendar **high** **[____]**.
+  * Organization calendar and events **high** **[done]**;
+  * Network calendar **high** **[done]**.
 * section *calendar* **high** **[____]** - With filter and search functionality for all events of all organizations.
 
 ### Interacting, commenting
-* section *discussion forum* **normal** **[done]** - Network content.
-* ?content type *poll* **low** **[____]** - Group content.
+* section *discussion forum* **high** **[____]** - Network content.
+* ?content type *poll* **low** **[____]** - Group content?.
 * ?content type *question* **low** **[____]** - Network content. For Q&A functionality.
 * section *wiki* **normal** **[____]** - Network content.
 * section *FAQ* **low** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
@@ -147,7 +148,7 @@ There a special issue [next steps][22] where the conversation on what we are doi
 [9]: https://github.com/miromarchi/rbv_org
 [10]: https://github.com/miromarchi/rbv_project
 [11]: https://github.com/miromarchi/rbv_view_explore
-[12]: https://github.com/miromarchi/rbv_rel
+[12]: https://github.com/miromarchi/rbv_relation
 [13]: https://github.com/miromarchi/rbv_com_fields
 [14]: https://github.com/fonzy85vr/retebuonvivere#developing
 [15]: https://github.com/miromarchi/rbv_org/wiki
@@ -158,3 +159,5 @@ There a special issue [next steps][22] where the conversation on what we are doi
 [20]: https://github.com/miromarchi/rbv_rel/blob/master/README.md
 [21]: https://github.com/miromarchi/rbv_relation/wiki
 [22]: https://github.com/fonzy85vr/retebuonvivere/issues/11
+[23]: https://github.com/miromarchi/rbv_view_graph
+[24]: https://github.com/miromarchi/rbv_event
