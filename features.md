@@ -14,18 +14,18 @@
 
 ***
 
-**Priority** is stated after feature title in relative terms: **high**, **normal**, **low**.
+* **Priority** is stated after feature title in relative terms: **high**, **normal**, **low**.
+* **Scope** of contents is of three types: **network**, **group**, **user** (network contents refer to all organizations, group contents refer only tho the organization group, and user contents refer to user profiles).
+* → **Specific documentation** (if present) is linked at each feature section and prefixed by a → symbol.
+* If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
+* There a special issue [next steps][22] where the conversation on what we are doing right now takes place. Comment there if you need to debate something.
 
-**Scope** of contents is of two types: **network**, **group** (network contents refer to all organizations and members while group contents refer only tho the organization group).
-
-→ Specific documentation (if present) is linked at each feature section.
-
-If you find something you can and want to **contribute** to, great! Let us know and start. Write me at miro.marchi@gmail.com. We have some mockups, documentation and ideas which are not yet published here.
-
-There a special issue [next steps][22] where the conversation on what we are doing right now takes place. Check it out.
 ***
 
 ### Organizations
+***
+
+***
 → Specific documentation for this topic and feature in rbv_org submodule's [wiki][15].
 
 * content type *organization* **high** **[done]** → [go to repository][9];
@@ -56,9 +56,15 @@ There a special issue [next steps][22] where the conversation on what we are doi
 * section *map* **normal** **[____]** - All the organizations and projects located on a map.
 
 ### Media management
+***
+
+***
 * Media functions **normal**  **[done]** - Manage pictures, videos and files for Organizations, projects, and all content types (Panopoly features).
 
 ### Relations
+***
+
+***
 → Specific documentation for this topic and feature in rbv_rel submodule's [README][20]
 
 → and mostly in the **[relation wiki][21]**.
@@ -77,20 +83,26 @@ There a special issue [next steps][22] where the conversation on what we are doi
   * make this viz a beautiful visualization **high** **[____]**.
 
 ### Posts
+***
+We need to allow organization members to post informative content of type post/article/news/update relative to their organization, and to show same kind of content which they post in other social network's organization pages.
+These posts should be visible in organization pages and in a specific section "follow the network" with a lot of customization (a kind of news reader).
+***
 * content type *post* **low** **[____]** (Group content. Organizations can post *news*, *posts* and *press review articles*;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **low** **[____]**;
 * RSS feeds importing **normal** **[____]**;
 * RSS feeds taxonomy based filtering **normal** **[____]**.
-* ?section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
+* section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
   * RSS feeds importing from organization websites **normal** **[____]**;
-  * social network integration **normal** **[____]** - stream from social networks like wiser.org, zoes.it, facebook;
+  * social network integration **normal** **[____]** - stream from social networks like wiser.org, zoes.it, facebook, twitter;
 * ?section *selected outsource information* **normal** **[____]** - RSS feeds from sources selected by the network organizations;
   * RSS feeds importing **normal** **[____]**;
   * RSS feeds taxonomy based filtering **normal** **[____]**.
-* ?an alternative to the previous section is a *content follow* functionality coupled with *user dashboard*, in order to allow users to have their personalized "follow the network" section.
 
 ### Shared calendar
+***
+
+***
 * content type *event* **high** **[done]** → [go to repository][24] - Group and network content. Organizations can have their own calendar of events and can see the network calendar in order to allow cooperative/collective planning;
   * RDF-mapped **low** **[____]**;
     * Schema.org mapping **high** **[____]**;
@@ -99,39 +111,63 @@ There a special issue [next steps][22] where the conversation on what we are doi
 * section *calendar* **high** **[____]** - With filter and search functionality for all events of all organizations.
 
 ### Interacting, commenting
-* section *discussion forum* **high** **[____]** - Network content.
+***
+We need to offer a useful interacting experience for users. Mainly for organization members and for interested people.
+***
+* section *discussion forum* **high** **[done]** - Network content.
 * ?content type *poll* **low** **[____]** - Group content?.
 * ?content type *question* **low** **[____]** - Network content. For Q&A functionality.
-* section *wiki* **normal** **[____]** - Network content.
+* section *wiki* **low** **[____]** - Network content.
 * section *FAQ* **low** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
+* section *content you follow* **normal** **[____]** - user content.  *user dashboard*, in order to allow users to have their personalized "follow the network" section.
 
 ### Tools
+***
+This section is where only network administrators can post content. Content tool should be anything we believe to be very useful as a tool for all organization. E.g. microcredit offered by an organization which should be known as a possibility by all the others,... Tools should have a flag to allow organizations to flag it if they use it.
+***
 * content type *tool* **low** **[____]** - Edit by administrators only. Tools examples: microcredit from local association, fund rising tool from local etical bank, ecc... 
   * Suggest-a-new tool functionality **low** **[____]** - All users can edit.
 * section tools **low** **[____]** - Useful tools which should spread among all organizations.
+* flag *using_tool* **low** **[____]** - group content. To allow organization to state that they use the tool.
+* *tools used* section **low** **[____]** - group content. A tab to show used tools.
 
 ### ?Books
+***
+
+***
 * content type *book* **low** **[____]** - Edit by administrators only;
   * Suggest-a-new book functionality **low** **[____]** - All users can edit;
 * section books **low** **[____]**, with books suggested from the civil society organizations for the government of the commons.
 
 ### Home page
+***
+
+***
 * section *home* **high** **[____]** - Network content;
   * panel *image slide* **normal** **[____]** - starred images from all organizations;
   * panel *last video* **low** - last 3 videos from all organizations;
   * paneel *upcoming events* **normal** - next 5 events from all organizations.
 
 ### Linked Open Data
+***
+
+***
 → Specific documentation for this topic and feature at [Semantic Web Structured data RDF][16] page of rbv_org submodule's [wiki][15]. 
 * section *SPARQL endpoint* **normal** **[done]** → [go to repository][18] - Allow open access of our data in the spirit of linked-open-data.
 * section *linked open data* **normal** **[____]** - Primary link menu and static page to explain what's all this about.
 
 ### Gamification
+***
+
+***
 * Congratulatory message after creating an *event* **normal** **[____]** - 'Congratulations! Editing your events in the shared caledar permit cooperative/collective planning. If all organizations do as you did, we'll have more coordination in the events porfolio of the civil society. This equals more audience, more collaborators, more results!'.
 * Congratulatory message after creating a *relation* **high** **[____]** - 'Congratulations! The relation you created is visible in the network graph [link to]. If all organizations do as you did, we can be visible as a connected and organized civil society and we can boost our capacity of changing the world better!".
 * Congratulatory message after editing *Organization profile* **low** **[____]** - ' '.
 
 ### Development
+***
+
+***
 → Specific documentation for this topic in rbv_profile submodule's [wiki][3].
 
 * project *makefile* **high** **[done]** → [go to repository][5] - Build the website from this makefile.
