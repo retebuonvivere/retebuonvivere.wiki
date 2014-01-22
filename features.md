@@ -143,12 +143,13 @@ This section is where only network administrators can post content. Content tool
 
 ### Home page
 ***
-
+The home page should be effective.
 ***
-* section *home* **high** **[____]** - Network content;
+* section *home* **high** **[done]** - Network content;
   * panel *image slide* **normal** **[____]** - starred images from all organizations;
-  * panel *last video* **low** - last 3 videos from all organizations;
-  * paneel *upcoming events* **normal** - next 5 events from all organizations.
+  * panel *last videos* **low** - last 3 videos from all organizations;
+  * paneel *upcoming events* **normal** - next 5 events from all organizations;
+  * logo **high** **[____]** .
 
 ### Linked Open Data
 ***
