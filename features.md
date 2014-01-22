@@ -92,10 +92,12 @@ These posts should be visible in organization pages and in a specific section "f
     * Schema.org mapping **low** **[____]**;
 * RSS feeds importing **normal** **[____]**;
 * RSS feeds taxonomy based filtering **normal** **[____]**.
+* widget *social networks* **low** **[____]** - group content. Display organization's social networks widgets (facebook, twitter...).
+  → check out [issue 29][25];
 * section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
   * RSS feeds importing from organization websites **normal** **[____]**;
   * social network integration **normal** **[____]** - stream from social networks like wiser.org, zoes.it, facebook, twitter;
-* ?section *selected outsource information* **normal** **[____]** - RSS feeds from sources selected by the network organizations;
+* ?subsection *selected outsource information* **normal** **[____]** - RSS feeds from sources selected by the network organizations;
   * RSS feeds importing **normal** **[____]**;
   * RSS feeds taxonomy based filtering **normal** **[____]**.
 
@@ -197,3 +199,4 @@ This section is where only network administrators can post content. Content tool
 [22]: https://github.com/fonzy85vr/retebuonvivere/issues/11
 [23]: https://github.com/miromarchi/rbv_view_graph
 [24]: https://github.com/miromarchi/rbv_event
+[25]: https://github.com/fonzy85vr/retebuonvivere/issues/29
