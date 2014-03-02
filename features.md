@@ -107,7 +107,7 @@ These posts should be visible in organization pages and in a specific section "f
 ***
 * content type *event* **high** **[done]** → [go to repository][24] - Group and network content. Organizations can have their own calendar of events and can see the network calendar in order to allow cooperative/collective planning;
   * RDF-mapped **low** **[____]**;
-    * Schema.org mapping **high** **[____]**;
+    * Schema.org mapping **high** **[done]**;
   * Organization calendar and events **high** **[done]**;
   * Network calendar **high** **[done]**.
 * section *calendar* **high** **[____]** - With filter and search functionality for all events of all organizations.
@@ -146,10 +146,10 @@ This section is where only network administrators can post content. Content tool
 The home page should be effective.
 ***
 * section *home* **high** **[done]** - Network content;
-  * panel *image slide* **normal** **[____]** - starred images from all organizations;
-  * panel *last videos* **low** - last 3 videos from all organizations;
+  * ?panel *image slide* **normal** **[____]** - starred images from all organizations;
+  * panel *last videos* **low** **[____]**- last 3 videos from all organizations;
   * paneel *upcoming events* **normal** - next 5 events from all organizations;
-  * logo **high** **[____]** .
+  * logo **high** **[done]** .
 
 ### Linked Open Data
 ***
