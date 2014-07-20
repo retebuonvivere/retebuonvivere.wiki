@@ -5,6 +5,7 @@
 * [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/features#posts)
 * [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/features#shared-calendar)
 * [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/features#interacting-commenting)
+* [Collaborative editing](https://github.com/fonzy85vr/retebuonvivere/wiki/features#collaborative-editing)
 * [Tools](https://github.com/fonzy85vr/retebuonvivere/wiki/features#tools)
 * [?Books](https://github.com/fonzy85vr/retebuonvivere/wiki/features#books)
 * [Home Page](https://github.com/fonzy85vr/retebuonvivere/wiki/features#home-page)
@@ -122,6 +123,18 @@ We need to offer a useful interacting experience for users. Mainly for organizat
 * section *wiki* **low** **[____]** - Network content.
 * section *FAQ* **low** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
 * section *content you follow* **normal** **[____]** - user content.  *user dashboard*, in order to allow users to have their personalized "follow the network" section.
+
+### Collaborative editing
+***
+We should leverage the community, adding a functionality like wikipedia to edit data, for all users. But this is process which should start with the ability to add nodes.
+***
+* organization members can add a collaboration from an unexistent organization to an existent project **high** **[done]** -
+* authenticated users can add a collaboration from an unexistent organization to an existent project **normal** **[____]** -
+* organization members can add an unexistent project **normal** **[____]** -
+* authenticated users can add an unexistent project **normal** **[____]** -
+* organization members can edit projects they collaborates to **[high]** **[____]** -
+
+Related issue: #90
 
 ### Tools
 ***
