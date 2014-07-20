@@ -134,7 +134,7 @@ We should leverage the community, adding a functionality like wikipedia to edit 
 * authenticated users can add an unexistent project **normal** **[____]** -
 * organization members can edit projects they collaborates to **[high]** **[____]** -
 
-Related issue: #90
+Related issue: #90 
 
 ### Tools
 ***
