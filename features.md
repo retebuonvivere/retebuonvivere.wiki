@@ -2,6 +2,7 @@
 * [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#organizations)
 * [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
 * [Relations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#relations)
+* [Graphs](https://github.com/fonzy85vr/retebuonvivere/wiki/features#graphs)
 * [Posts](https://github.com/fonzy85vr/retebuonvivere/wiki/features#posts)
 * [Shared calendar](https://github.com/fonzy85vr/retebuonvivere/wiki/features#shared-calendar)
 * [Interacting, commenting](https://github.com/fonzy85vr/retebuonvivere/wiki/features#interacting-commenting)
@@ -82,6 +83,13 @@
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
 * section *see the network* (or *the graph*) **high** **[done]** → [go to repository][23] - Displaying organizations and projects as *nodes* and relations as *ties*, following the graph visualization theory.
   * make this viz a beautiful visualization **high** **[____]**.
+
+### Graphs
+***
+Relations should be visible as a network graph using graph theory, network analysis style graphs.
+***
+* network graphs using d3.js **high** **[done]**
+* timeful meshwork graphs **normal** **[____]** → [go to repository][26]
 
 ### Posts
 ***
@@ -214,3 +222,4 @@ The home page should be effective.
 [23]: https://github.com/miromarchi/rbv_view_graph
 [24]: https://github.com/miromarchi/rbv_event
 [25]: https://github.com/fonzy85vr/retebuonvivere/issues/29
+[26]: https://github.com/miromarchi/rbv_meshwork
