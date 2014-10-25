@@ -1,3 +1,5 @@
+**Please keep in mind that this list is not complete nor completely updated. But it is a good point to start. If you want to contribute, get in touch with us, write to miro.marchi@gmail.com**.
+
 ### table of contents
 * [Organizations](https://github.com/fonzy85vr/retebuonvivere/wiki/features#organizations)
 * [Media management](https://github.com/fonzy85vr/retebuonvivere/wiki/features#media-management)
@@ -54,7 +56,7 @@
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
 * section *explore the network* **high** **[done]** → [go to repository][11] - list of all organizations and projects;
   * taxonomy based filters **high** **[done]**;
-  * search funcionality **normal** **[____]**.
+  * search funcionality **normal** **[done]** - (Panopoly features).
 * section *map* **normal** **[____]** - All the organizations and projects located on a map.
 
 ### Media management
@@ -82,33 +84,32 @@
   * RDF-mapped **low** **[____]**;
   * suggest-a-new term functionality **normal** **[____]** - All users can edit.
 * section *see the network* (or *the graph*) **high** **[done]** → [go to repository][23] - Displaying organizations and projects as *nodes* and relations as *ties*, following the graph visualization theory.
-  * make this viz a beautiful visualization **high** **[____]**.
 
 ### Graphs
 ***
 Relations should be visible as a network graph using graph theory, network analysis style graphs.
 ***
-* network graphs using d3.js **high** **[done]**
-* timeful meshwork graphs **normal** **[____]** → [go to repository][26]
+* network graphs using d3.js **high** **[done]** → [go to repository][27]
+* timeful meshwork graphs **normal** **[done]** → [go to repository][26]
 
 ### Posts
 ***
-We need to allow organization members to post informative content of type post/article/news/update relative to their organization, and to show same kind of content which they post in other social network's organization pages.
+Allow organization members to post informative content of type post/article/news/update relative to their organization, and to show same kind of content which they post in other social network's organization pages.
 These posts should be visible in organization pages and in a specific section "follow the network" with a lot of customization (a kind of news reader).
 ***
-* content type *post* **low** **[____]** (Group content. Organizations can post *news*, *posts* and *press review articles*;
-  * RDF-mapped **low** **[____]**;
-    * Schema.org mapping **low** **[____]**;
-* RSS feeds importing **normal** **[____]**;
-* RSS feeds taxonomy based filtering **normal** **[____]**.
+* content type *post* **suspended** **[____]** (Group content. Organizations can post *news*, *posts* and *press review articles*;
+  * RDF-mapped **suspended** **[____]**;
+    * Schema.org mapping **suspended** **[____]**;
+* RSS feeds importing **suspended** **[____]**;
+* RSS feeds taxonomy based filtering **suspended** **[____]**.
 * widget *social networks* **low** **[____]** - group content. Display organization's social networks widgets (facebook, twitter...).
   → check out [issue 29][25];
-* section *follow the network* **normal** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
-  * RSS feeds importing from organization websites **normal** **[____]**;
-  * social network integration **normal** **[____]** - stream from social networks like wiser.org, zoes.it, facebook, twitter;
-* ?subsection *selected outsource information* **normal** **[____]** - RSS feeds from sources selected by the network organizations;
-  * RSS feeds importing **normal** **[____]**;
-  * RSS feeds taxonomy based filtering **normal** **[____]**.
+* section *follow the network* **suspended** **[____]** - Streaming with search and filter funcionalities for all post nodes of all groups;
+  * RSS feeds importing from organization websites **suspended** **[____]**;
+  * social network integration **low** **[____]** - stream from social networks like wiser.org, zoes.it, facebook, twitter;
+* ?subsection *selected outsource information* **suspended** **[____]** - RSS feeds from sources selected by the network organizations;
+  * RSS feeds importing **suspended** **[____]**;
+  * RSS feeds taxonomy based filtering **suspended** **[____]**.
 
 ### Shared calendar
 ***
@@ -119,24 +120,24 @@ These posts should be visible in organization pages and in a specific section "f
     * Schema.org mapping **high** **[done]**;
   * Organization calendar and events **high** **[done]**;
   * Network calendar **high** **[done]**.
-* section *calendar* **high** **[____]** - With filter and search functionality for all events of all organizations.
+* section *calendar* **low** **[____]** - With filter and search functionality for all events of all organizations.
 
 ### Interacting, commenting
 ***
 We need to offer a useful interacting experience for users. Mainly for organization members and for interested people.
 ***
 * section *discussion forum* **high** **[done]** - Network content.
-* ?content type *poll* **low** **[____]** - Group content?.
-* ?content type *question* **low** **[____]** - Network content. For Q&A functionality.
-* section *wiki* **low** **[____]** - Network content.
-* section *FAQ* **low** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
-* section *content you follow* **normal** **[____]** - user content.  *user dashboard*, in order to allow users to have their personalized "follow the network" section.
+* ?content type *poll* **suspended** **[____]** - Group content?.
+* ?content type *question* **suspended** **[____]** - Network content. For Q&A functionality.
+* section *wiki* **suspended** **[____]** - Network content.
+* section *FAQ* **suspended** **[____]** - Network content. Edit by administrators only. Forum most active discussions can become FAQs.
+* subscription to content **high** **[____]** - user content.  Allow users to subscribe to groups, projects, events, tags and receive email notifications for updates.
 
 ### Collaborative editing
 ***
 We should leverage the community, adding a functionality like wikipedia to edit data, for all users. But this is process which should start with the ability to add nodes.
 ***
-* organization members can add a collaboration from an unexistent organization to an existent project **high** **[done]** -
+* organization members can add a collaboration from an *unexistent* organization to an existent project **high** **[done]** -
 * authenticated users can add a collaboration from an unexistent organization to an existent project **normal** **[____]** -
 * organization members can add an unexistent project **normal** **[____]** -
 * authenticated users can add an unexistent project **normal** **[____]** -
@@ -148,28 +149,28 @@ Related issue: [#90](https://github.com/fonzy85vr/retebuonvivere/issues/90)
 ***
 This section is where only network administrators can post content. Content tool should be anything we believe to be very useful as a tool for all organization. E.g. microcredit offered by an organization which should be known as a possibility by all the others,... Tools should have a flag to allow organizations to flag it if they use it.
 ***
-* content type *tool* **low** **[____]** - Edit by administrators only. Tools examples: microcredit from local association, fund rising tool from local etical bank, ecc... 
-  * Suggest-a-new tool functionality **low** **[____]** - All users can edit.
-* section tools **low** **[____]** - Useful tools which should spread among all organizations.
-* flag *using_tool* **low** **[____]** - group content. To allow organization to state that they use the tool.
-* *tools used* section **low** **[____]** - group content. A tab to show used tools.
+* content type *tool* **suspended** **[____]** - Edit by administrators only. Tools examples: microcredit from local association, fund rising tool from local etical bank, ecc... 
+  * Suggest-a-new tool functionality **suspended** **[____]** - All users can edit.
+* section tools **suspended** **[____]** - Useful tools which should spread among all organizations.
+* flag *using_tool* **suspended** **[____]** - group content. To allow organization to state that they use the tool.
+* *tools used* section **suspended** **[____]** - group content. A tab to show used tools.
 
 ### ?Books
 ***
 
 ***
-* content type *book* **low** **[____]** - Edit by administrators only;
-  * Suggest-a-new book functionality **low** **[____]** - All users can edit;
-* section books **low** **[____]**, with books suggested from the civil society organizations for the government of the commons.
+* content type *book* **suspended** **[____]** - Edit by administrators only;
+  * Suggest-a-new book functionality **suspended** **[____]** - All users can edit;
+* section books **suspended** **[____]**, with books suggested from the civil society organizations for the government of the commons.
 
 ### Home page
 ***
 The home page should be effective.
 ***
 * section *home* **high** **[done]** - Network content;
-  * ?panel *image slide* **normal** **[____]** - starred images from all organizations;
-  * panel *last videos* **low** **[____]**- last 3 videos from all organizations;
-  * paneel *upcoming events* **normal** - next 5 events from all organizations;
+  * ?panel *image slide* **suspended** **[____]** - starred images from all organizations;
+  * panel *last videos* **suspended** **[____]**- last 3 videos from all organizations;
+  * panel *upcoming events* **suspended** **[____]** - next 5 events from all organizations;
   * logo **high** **[done]** .
 
 ### Linked Open Data
@@ -185,8 +186,10 @@ The home page should be effective.
 
 ***
 * Congratulatory message after creating an *event* **normal** **[____]** - 'Congratulations! Editing your events in the shared caledar permit cooperative/collective planning. If all organizations do as you did, we'll have more coordination in the events porfolio of the civil society. This equals more audience, more collaborators, more results!'.
-* Congratulatory message after creating a *relation* **high** **[____]** - 'Congratulations! The relation you created is visible in the network graph [link to]. If all organizations do as you did, we can be visible as a connected and organized civil society and we can boost our capacity of changing the world better!".
+* Congratulatory message after creating a *collaboration* **high** **[____]** - 'Congratulations! The relation you created is visible in the network graph [link to]. If all organizations do as you did, we can be visible as a connected and organized civil society and we can boost our capacity of changing the world better!".
 * Congratulatory message after editing *Organization profile* **low** **[____]** - ' '.
+* Completeness of nodes **normal** **[____]** -
+* Missing organization feature **normal** **[____]** - Organization automatically created should be visible as a missing picture and ask org members to join.
 
 ### Development
 ***
@@ -223,3 +226,4 @@ The home page should be effective.
 [24]: https://github.com/miromarchi/rbv_event
 [25]: https://github.com/fonzy85vr/retebuonvivere/issues/29
 [26]: https://github.com/miromarchi/rbv_meshwork
+[27]: https://github.com/miromarchi/rbv_network
