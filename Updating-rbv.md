@@ -1,12 +1,21 @@
 How to update retebuonvivere
 ----------------------------
-Edit path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make and change modules version with latest panopoly version.
+I'm writing here instructions mainly as a reminder, so they can change a bit, depending on one's own enviroment.
 
-```shell
-cd path/to/sitename
-drush make path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
-```
+* get into www-data as primary group (avoid drush cache permission problems this way)
+
+  `newgrp www-data`
+
+* create new make file
+
+  Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and change modules version with latest panopoly version. Change also drupal core version and add modules with versions in case you need to update modules out of the panopoly pachage.
+
+* update files
+  ```shell
+  cd path/to/sitename
+  drush make path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
+  ```
 
 * If you want to skip drupal core updates
 
-`drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+  `drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
