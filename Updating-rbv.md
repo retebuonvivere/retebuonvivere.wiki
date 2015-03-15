@@ -24,6 +24,13 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
     `drush make --concurrency=5 path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
 
 * Update database (if needed)
+
   `drush updb`
 
 * check results in report/status page of your website
+
+* there is a bug with profile and you'll probably need to update database manually. Go to phpmyadmin and
+
+  ```SQL
+  UPDATE `system` SET status=1 WHERE name='rbv_profile';
+  ```
