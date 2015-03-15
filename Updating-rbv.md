@@ -16,9 +16,12 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
   drush make path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
   ```
 
-* If you want to skip drupal core updates
+  * If you want to skip drupal core updates
 
-  `drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+    `drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+
+  * On my system I also need to use the --concurrency option
+    `drush make --concurrency=5 path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
 
 * Update database (if needed)
   `drush updb`
