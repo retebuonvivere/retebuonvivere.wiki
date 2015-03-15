@@ -1,7 +1,7 @@
 How to update retebuonvivere
 ----------------------------
 
-`shell
+```shell
 cd path/to/sitename
 drush make path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
 ```
