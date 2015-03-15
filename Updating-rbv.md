@@ -19,3 +19,8 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 * If you want to skip drupal core updates
 
   `drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+
+* Update database (if needed)
+  `drush updb`
+
+* check results in report/status page of your website
