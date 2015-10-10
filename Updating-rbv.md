@@ -2,35 +2,69 @@ How to update retebuonvivere
 ----------------------------
 I'm writing here instructions mainly as a reminder, so they can change a bit, depending on one's own enviroment.
 
-* get into www-data as primary group (avoid drush cache permission problems this way)
+* get into *www-data* as primary group (to avoid drush cache permission problems)
 
   `newgrp www-data`
 
 * create new make file
 
-  Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and change modules version with latest panopoly version. Change also drupal core version and add modules with versions in case you need to update modules out of the panopoly pachage.
+  Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and *update modules' versions* with latest panopoly and drupal core versions. Add latest contrib modules in case you need to update any module not included in the panopoly pachage.
 
 * update files
   ```shell
-  cd path/to/sitename
-  drush make path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
+  cd path/to/drupalroot
+  drush make --concurrency=5 path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
   ```
 
   * If you want to skip drupal core updates
 
-    `drush make --no-core path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+    `drush make --no-core lastmakefilename.make .`
 
-  * On my system I also need to use the --concurrency option
-    `drush make --concurrency=5 path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .`
+  * On my system I also need to use the *--concurrency* option with value of 4 or 5
+    `drush make --concurrency=5 lastmakefilename.make .`
+
+  * If you need to exclude drush download cache
+
+    `drush make --no-core lastmakefilename.make .`
 
 * Update database (if needed)
 
   `drush updb`
 
-* check results in report/status page of your website
+* check results in report/status page of the website at `websiteurl/admin/reports/status`
+  * You might need to protect from writing default settings.php with 
+    `chmod a-w sites/default/settings.php`
 
-* there is a bug with profile and you'll probably need to update database manually. Go to phpmyadmin and
+* there is a bug with profile and you'll probably need to update database manually. Go to *phpmyadmin* and
 
   ```SQL
   UPDATE `system` SET status=1 WHERE name='rbv_profile';
   ```
+
+* Check out RBV features at `websiteurl/admin/structure/features`, you might need to update or revert something.
+
+* Commit changed makefile (and any other needed change) in git repository
+  ```git
+  git add -A
+  git commit -am "message"
+  git push
+  ```
+
+* Update the server using *webmin*
+
+* login in the server with *ssh*, and pull the changes
+  ```shell
+  ssh user@servername
+  cd retebuonvivere
+  git pull
+  ```
+
+* verify features' status if you committed any changes
+  ```shell
+  cd drupalroot/sites/all/features
+  drush fd
+  ```
+
+* check status report in the production website
+
+* 
