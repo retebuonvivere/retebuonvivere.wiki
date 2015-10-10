@@ -1,6 +1,6 @@
 How to update retebuonvivere
 ----------------------------
-I'm writing here instructions mainly as a reminder, so they can change a bit, depending on one's own enviroment.
+I'm writing here instructions mainly as a reminder, so they can change a bit, depending on one's own enviroment. Read more at https://www.drupal.org/node/2272177
 
 * get into *www-data* as primary group (to avoid drush cache permission problems)
 
