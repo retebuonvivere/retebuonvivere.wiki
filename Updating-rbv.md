@@ -27,7 +27,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
     `drush make --no-core lastmakefilename.make .`
 
-* Update database (if needed)
+* Update database 
 
   `drush updb`
 
@@ -40,11 +40,17 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
   ```SQL
   UPDATE `system` SET status=1 WHERE name='rbv_profile';
   ```
+* If needed, this is a quick workaround to the layouts problem
+
+  ```shell
+  cd sites/all/modules/contrib/radix_layouts/plugins/layouts
+  grep -rl container-fluid | xargs sed -i 's/container-fluid/container/g'
+  ``` 
 
 * Check out RBV features at `websiteurl/admin/structure/features`, you might need to update or revert something.
 
 * Commit changed makefile (and any other needed change) in git repository
-  ```git
+  ```shell
   git add -A
   git commit -am "message"
   git push
@@ -65,6 +71,8 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
   drush fd
   ```
 
-* check status report in the production website
+* clear site caches if needed
+  `drush cc all` or `drush cc css-js` or `drush cc views` or ...
 
-* 
+
+* check status report in the production website
