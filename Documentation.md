@@ -1,4 +1,4 @@
-#Tecnology stack
+#Technology stack
 * Operative System (Server Side): **Linux** (Debian distribution)
   * Shell: **Bash** [wikipedia page](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
 * Web Server: **Apache** [wikipedia page](https://en.wikipedia.org/wiki/Apache_HTTP_Server)
@@ -13,7 +13,6 @@
     * Programming Language used: **javascript** [wikipedia page](https://en.wikipedia.org/wiki/JavaScript)
 * Versioning Control System: **Git** [wikipedia page](https://en.wikipedia.org/wiki/Git_(software))
   * Repository Hosting Service: **GitHub** [wikipedia page](https://en.wikipedia.org/wiki/GitHub)
-
 
 
 # Documentation resources
