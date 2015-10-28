@@ -10,7 +10,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
   Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and *update modules' versions* with latest panopoly and drupal core versions. Add latest contrib modules in case you need to update any module not included in the panopoly pachage.
 
-* update files
+* **(a) update files**
   ```shell
   cd path/to/drupalroot
   drush make --concurrency=5 path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make .
@@ -27,7 +27,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
     `drush make --no-core lastmakefilename.make .`
 
-* Update database 
+* **(b) Update database**
 
   `drush updb`
 
@@ -49,7 +49,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
 * Check out RBV features at `websiteurl/admin/structure/features`, you might need to update or revert something.
 
-* Commit changed makefile (and any other needed change) in git repository
+* **(c)** Commit changed makefile (and any other needed change) in git repository
   ```shell
   git add -A
   git commit -am "message"
@@ -71,8 +71,9 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
   drush fd
   ```
 
+* re-run part **(a)** and **(b)**
+
 * clear site caches if needed
   `drush cc all` or `drush cc css-js` or `drush cc views` or ...
-
 
 * check status report in the production website
