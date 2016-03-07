@@ -77,3 +77,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
   `drush cc all` or `drush cc css-js` or `drush cc views` or ...
 
 * check status report in the production website
+
+update theme
+------------
+* After updating kalatheme (<code>drush up kalatheme</code>) remember to go to the settings page (/admin/appearance/settings/rbv_kala_default) and resave it.
