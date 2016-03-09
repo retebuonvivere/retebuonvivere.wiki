@@ -25,7 +25,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
   * If you need to exclude drush download cache
 
-    `drush make --no-core lastmakefilename.make .`
+    `drush make --no-cache lastmakefilename.make .`
 
 * **(b) Update database**
 
