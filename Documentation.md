@@ -9,8 +9,8 @@
   * Drupal Distribution: **Panopoly** [Drupal.org page](https://www.drupal.org/project/panopoly)
 * Theming Framework: **Twitter Bootstrap** [website](http://getbootstrap.com/)
   * Programming Language for styling: **CSS** [wikipedia page](https://en.wikipedia.org/wiki/Cascading_Style_Sheets)
-  * Graphic Library for graphs: **D3.js** [wikipedia page](https://en.wikipedia.org/wiki/D3.js)
-    * Programming Language used: **javascript** [wikipedia page](https://en.wikipedia.org/wiki/JavaScript)
+* Graphic Library for graphs: **D3.js** [wikipedia page](https://en.wikipedia.org/wiki/D3.js)
+  * Programming Language used: **javascript** [wikipedia page](https://en.wikipedia.org/wiki/JavaScript)
 * Versioning Control System: **Git** [wikipedia page](https://en.wikipedia.org/wiki/Git_(software))
   * Repository Hosting Service: **GitHub** [wikipedia page](https://en.wikipedia.org/wiki/GitHub)
 
