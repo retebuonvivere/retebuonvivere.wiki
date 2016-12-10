@@ -8,7 +8,7 @@ I'm writing here instructions mainly as a reminder, so they can change a bit, de
 
 * create new make file
 
-  Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and *update modules' versions* with latest panopoly and drupal core versions. Add latest contrib modules in case you need to update any module not included in the panopoly pachage.
+  Edit `path/to/reponame/drupal/makes/rbv_make/lastmakefilename.make` and *update modules' versions* with latest panopoly and drupal core versions. Add latest contrib modules in case you need to update any module not included in the panopoly package.
 
 * **(a) update files**
   ```shell
